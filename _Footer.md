@@ -1,0 +1,1 @@
+© 2025 easidoo GmbH (https://easidoo.com). All rights reserved.
